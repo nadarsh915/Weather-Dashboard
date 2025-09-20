@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tiny Weather App</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Tiny Weather — Full Stack</h1>
+
+    <form id="searchForm">
+      <input id="cityInput" placeholder="Enter city (e.g. Hyderabad)" autocomplete="off" />
+      <button type="submit">Get Weather</button>
+    </form>
+
+    <div id="message" class="message"></div>
+
+    <section id="card" class="card hidden">
+      <div class="card-left">
+        <img id="icon" alt="weather icon" />
+      </div>
+      <div class="card-right">
+        <h2 id="location"></h2>
+        <p id="cond"></p>
+        <p><strong>Temperature:</strong> <span id="temp"></span> °C</p>
+        <p><strong>Feels like:</strong> <span id="feels"></span> °C</p>
+        <p><strong>Humidity:</strong> <span id="hum"></span>%</p>
+        <p><strong>Wind:</strong> <span id="wind"></span> m/s</p>
+        <p id="cachedNote" class="muted"></p>
+      </div>
+    </section>
+
+    <footer>
+      <small>Data provided by OpenWeather • Built with Flask + Vanilla JS</small>
+    </footer>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
